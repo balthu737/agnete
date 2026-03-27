@@ -117,6 +117,7 @@ class Agent:
             err = f'Error al crear o modificar el archivo {path}'
             print(err)
             return err
+    
     def process_response(self, response):
         #True = si llama a una funcion. False = No hubo llamado
         message = response.message
@@ -146,4 +147,4 @@ class Agent:
                 })
             return True 
         else:
-            print(f'Esclavo: {message.content}')
+            print(f'Esclavo AI: {message.content}')
